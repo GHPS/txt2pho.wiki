@@ -1,6 +1,4 @@
-* Häufig gestellte Fragen (FAQ)
-
-** txt2pho spricht Wörter mit Umlauten falsch aus
+* txt2pho spricht Wörter mit Umlauten falsch aus
 
 txt2pho erwartet eine Eingabedatei, in der die deutschen Umlaute nach ISO-8859-1 kodiert sind. Dieser
 Standard ist etwas in die Jahre gekommen, heutzutage werden viele Texte von Editoren, aber auch von der
@@ -40,7 +38,7 @@ l 55  24  76  60  76  96  76
 _ 483   4  85   8  85  12  85  16  85  20  85  24  85  29  85  33  85  37  85  41  85 
 #+END_SRC
 
-** Andere Compilerversion verwenden
+* Andere Compilerversion verwenden
 
    txt2pho (und preproc) ist recht genügsam, was die Version
    des verwendeten GCC-Compilers angeht. Jede Version, die in
